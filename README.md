@@ -1,6 +1,6 @@
 # Hi, I'm Sushma 👋
 
-AI Engineer at Strategy (formerly MicroStrategy), building production LLM systems — multi-agent orchestration, RAG, and MCP tooling for enterprise conversational BI.
+AI Engineer, building production LLM systems — multi-agent orchestration, RAG, and MCP tooling for enterprise conversational BI.
 
 I work on the layer between "the model works in a notebook" and "the model survives production": agent orchestration, evaluation frameworks, hallucination detection, and the infrastructure that lets LLM-powered features actually ship.
 
