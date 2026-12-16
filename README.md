@@ -1,25 +1,19 @@
-# Hi, I'm Sushma 👋
+# Sushma Ganapuram
 
-AI Engineer, building production LLM systems — multi-agent orchestration, RAG, and MCP tooling for enterprise conversational BI.
+**I build AI agents, then try to break them.**
 
-I work on the layer between "the model works in a notebook" and "the model survives production": agent orchestration, evaluation frameworks, hallucination detection, and the infrastructure that lets LLM-powered features actually ship.
+I’m an AI engineer who builds production agents with Python and LangGraph. I like debugging the parts that look fine in a demo: a tool call that fails for one customer, a query plan that looks right but can’t run, or a memory lookup that slows down every turn.
 
-## What I'm building
+[Portfolio](https://sush06.github.io/) · [LinkedIn](https://www.linkedin.com/in/sushr06/) · [Medium](https://medium.com/@sushr06)
 
-- 🔍 **[vault-mcp](https://github.com/sush06/vault-mcp)** — an MCP server for a personal knowledge base with hybrid keyword + semantic search. Benchmarked, not just assumed to work: hybrid search beats keyword-only and vector-only baselines on recall@3 and MRR, measured against a hand-labeled eval set.
-- 🧭 **PolyQuery** *(in progress)* — research on routing natural language queries across heterogeneous data backends (SQL, graph databases, generated code) instead of assuming one query language fits every question. More soon.
+## Start here: AgentEval
 
-## What I work with
+I built [AgentEval](https://github.com/sush06/AgentEval) to replay agent tasks and see exactly where behavior changes. In a synthetic PolyQuery replay, invalid plans were being retried as if the model server had failed. Fixing that distinction removed **11 unnecessary attempts without changing which tasks passed**.
 
-**LLMs & Agents:** GPT-4/4o, Claude, LangChain, ReAct multi-agent systems, RAG, MCP, prompt engineering, LLM evaluation
-**ML:** PyTorch, TensorFlow, Hugging Face Transformers, scikit-learn
-**Backend:** Python, FastAPI, async/concurrent programming, Docker, Kubernetes
-**Cloud & Data:** AWS (SageMaker, Lambda, Glue, Athena), SQL, PostgreSQL, MongoDB
+[Watch the demo](https://github.com/sush06/AgentEval/blob/main/demo/agenteval-fixture-demo.webm) · [Read the case study](https://github.com/sush06/AgentEval/blob/main/docs/polyquery/findings.md)
 
-## Currently reading into
+## Other projects
 
-Fine-tuning (LoRA/PEFT), retrieval quality evaluation, and where routing/orchestration research meets production systems.
+**[PolyQuery](https://github.com/sush06/PolyQuery)** turns plain-English questions into validated plans for SQL, graphs, or Python statistics. Fine-tuning improved how the model wired steps together. Getting the plan right and getting the final answer right still turned out to be different problems. [Read what broke](https://medium.com/@sushr06/building-polyquery-part-2-what-fine-tuning-a-4b-query-planner-actually-improved-1a5a00c40696) · [See the backend routing experiment](https://github.com/sush06/PolyQuery/blob/main/docs/physical-routing.md)
 
----
-
-📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/sushr06/)
+**[vault-mcp](https://github.com/sush06/vault-mcp)** lets an MCP client search my notes by exact terms or meaning. My first eval was too easy: every search method scored perfectly. On a harder set of **29 hand-labeled queries**, hybrid search reached **100% Recall@3**, vs. **94.8%** for keyword search and **93.1%** for vector search.
